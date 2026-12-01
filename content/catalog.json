@@ -1,0 +1,267 @@
+[
+  {
+    "module_id": 1,
+    "title": "I am, you are: глагол to be",
+    "category": "Времена и глагольные конструкции"
+  },
+  {
+    "module_id": 2,
+    "title": "Me, you, him: личные местоимения",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 3,
+    "title": "My, your, his: чьё это?",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 4,
+    "title": "A or The: артикли",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 5,
+    "title": "One or many: множественное число",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 6,
+    "title": "Is it? Do you? Вопросы",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 7,
+    "title": "No, not, don't: отрицание",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 8,
+    "title": "I'm, don't, can't: сокращения",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 9,
+    "title": "There is, there are: что где находится",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 10,
+    "title": "In, on, at: предлоги",
+    "category": "Предлоги"
+  },
+  {
+    "module_id": 11,
+    "title": "Big, bigger, the biggest: степени сравнения",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 12,
+    "title": "Quick or quickly: наречия образа действия",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 13,
+    "title": "Always, often, never: как часто?",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 14,
+    "title": "Can, must, should: модальные глаголы",
+    "category": "Модальные глаголы"
+  },
+  {
+    "module_id": 15,
+    "title": "And, but, because: союзы",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 16,
+    "title": "Walked or went: правильные и неправильные глаголы",
+    "category": "Времена и глагольные конструкции"
+  },
+  {
+    "module_id": 17,
+    "title": "Was or were: прошедшее время глагола to be",
+    "category": "Времена и глагольные конструкции"
+  },
+  {
+    "module_id": 18,
+    "title": "Going to: планы и намерения",
+    "category": "Времена и глагольные конструкции"
+  },
+  {
+    "module_id": 19,
+    "title": "Will or going to: будущее время",
+    "category": "Времена и глагольные конструкции"
+  },
+  {
+    "module_id": 20,
+    "title": "Now or every day: Present Continuous и Present Simple",
+    "category": "Времена и глагольные конструкции"
+  },
+  {
+    "module_id": 21,
+    "title": "Have got, has got: владение и описание",
+    "category": "Времена и глагольные конструкции"
+  },
+  {
+    "module_id": 22,
+    "title": "Some, any, no: неопределённые местоимения и определители",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 23,
+    "title": "Much, many, a lot of: количество",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 24,
+    "title": "A few, a little: немного",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 25,
+    "title": "Me, him, them: объектные местоимения",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 26,
+    "title": "My, your, his: притяжательные местоимения (определители)",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 27,
+    "title": "Mine, yours, theirs: абсолютные притяжательные местоимения",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 28,
+    "title": "This, that, these, those: указательные слова",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 29,
+    "title": "In, on, at: предлоги места и времени",
+    "category": "Предлоги"
+  },
+  {
+    "module_id": 30,
+    "title": "Under, next to, behind, in front of: предлоги положения",
+    "category": "Предлоги"
+  },
+  {
+    "module_id": 31,
+    "title": "Prepositions of movement: предлоги движения",
+    "category": "Предлоги"
+  },
+  {
+    "module_id": 32,
+    "title": "Can, could, may: способности, просьбы и разрешение",
+    "category": "Модальные глаголы"
+  },
+  {
+    "module_id": 33,
+    "title": "Must, have to: необходимость, правило и обязанность",
+    "category": "Модальные глаголы"
+  },
+  {
+    "module_id": 34,
+    "title": "Should, shouldn't: советы и рекомендации",
+    "category": "Модальные глаголы"
+  },
+  {
+    "module_id": 35,
+    "title": "Imperatives: повелительное наклонение, просьбы и инструкции",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 36,
+    "title": "Let's...: совместные действия и предложения",
+    "category": "Разговорный английский"
+  },
+  {
+    "module_id": 37,
+    "title": "And, but, so, because: базовые союзы",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 38,
+    "title": "Question words: who, what, where, when, why, how",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 39,
+    "title": "Word order in questions and statements: порядок слов в утверждениях и вопросах",
+    "category": "Основы грамматики"
+  },
+  {
+    "module_id": 40,
+    "title": "Short answers and tag-style agreement: краткие ответы и согласие",
+    "category": "Разговорный английский"
+  },
+  {
+    "module_id": 41,
+    "title": "Politeness, requests and offers: вежливые просьбы и предложения помощи",
+    "category": "Разговорный английский"
+  },
+  {
+    "module_id": 42,
+    "title": "Everyday dialogues and small talk: бытовые диалоги и светская беседа",
+    "category": "Разговорный английский"
+  },
+  {
+    "module_id": 43,
+    "title": "Shopping, money and prices: покупки, деньги и цены",
+    "category": "Тематическая лексика"
+  },
+  {
+    "module_id": 44,
+    "title": "Directions, transport and travel: ориентиры на местности, транспорт и поездки",
+    "category": "Тематическая лексика"
+  },
+  {
+    "module_id": 45,
+    "title": "At a restaurant, café and ordering food: в кафе и ресторане, заказ еды",
+    "category": "Тематическая лексика"
+  },
+  {
+    "module_id": 46,
+    "title": "At the hotel, check-in and check-out: в отеле — заселение и выезд",
+    "category": "Тематическая лексика"
+  },
+  {
+    "module_id": 47,
+    "title": "Health, emergencies and feelings: здоровье, экстренные ситуации и самочувствие",
+    "category": "Тематическая лексика"
+  },
+  {
+    "module_id": 48,
+    "title": "Time, dates, weather and daily routines: время, даты, погода и распорядок дня",
+    "category": "Тематическая лексика"
+  },
+  {
+    "module_id": 49,
+    "title": "Opinions, agreement and disagreement: мнения, согласие и несогласие",
+    "category": "Разговорный английский"
+  },
+  {
+    "module_id": 50,
+    "title": "Free time and daily routines",
+    "category": "Аудирование"
+  },
+  {
+    "module_id": 51,
+    "title": "Improving English",
+    "category": "Аудирование"
+  },
+  {
+    "module_id": 52,
+    "title": "Different generations",
+    "category": "Аудирование"
+  },
+  {
+    "module_id": 53,
+    "title": "Work",
+    "category": "Аудирование"
+  }
+]

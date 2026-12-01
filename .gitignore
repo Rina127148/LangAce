@@ -1,0 +1,41 @@
+# Конфиденциальные данные и настройки
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Локальная база данных SQLite
+storage/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Виртуальное окружение Python
+.venv/
+venv/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Резервные копии и архивы
+*.zip
+*.bak
+*.backup
+backup/
+backups/
+
+# Настройки редакторов
+.vscode/
+.idea/
+
+# Временные и системные файлы
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

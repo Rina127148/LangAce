@@ -1,0 +1,365 @@
+/* LangAce — адаптивное оформление интерфейса */
+/* Карточки идут в порядке каталога; сетка сама выбирает число колонок.
+   Поддерживаем варианты DOM Streamlit с внутренней рамкой и без неё. */
+.stApp :is(.st-key-lesson_grid,.st-key-test_grid)[data-testid="stVerticalBlock"],
+.stApp :is(.st-key-lesson_grid,.st-key-test_grid):not([data-testid="stVerticalBlock"]) > [data-testid="stVerticalBlock"],
+.stApp :is(.st-key-lesson_grid,.st-key-test_grid):not([data-testid="stVerticalBlock"]) > [data-testid="stVerticalBlockBorderWrapper"] > [data-testid="stVerticalBlock"] {
+    display: grid !important;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    align-items: start;
+    gap: 1rem !important;
+    width: 100% !important;
+    min-width: 0 !important;
+}
+.stApp :is(.st-key-lesson_grid,.st-key-test_grid) > *,
+.stApp :is(.st-key-lesson_grid,.st-key-test_grid) [data-testid="stColumn"] { min-width: 0; }
+
+@media (max-width: 1100px) {
+    /* На планшетах боковое меню заменяется компактным верхним блоком. */
+    .stApp [data-testid="stSidebar"],
+    .stApp [data-testid="stSidebarCollapsedControl"],
+    .stApp [data-testid="stSidebarCollapseButton"],
+    .stApp [data-testid="collapsedControl"] { display: none !important; }
+    .stApp [data-testid="stMain"] :is(.block-container,[data-testid="stMainBlockContainer"]) {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: .4rem clamp(12px,2.2vw,24px) 2rem !important;
+        margin-inline: auto !important;
+        box-sizing: border-box !important;
+        min-width: 0 !important;
+    }
+    .stApp [data-testid="stMain"] { min-width: 0 !important; width: 100% !important; flex: 1 1 100% !important; margin-inline: 0 !important; }
+    /* Пустые элементы, содержащие только стили, не резервируют высоту. */
+    .stApp :is([data-testid="stElementContainer"],.stElementContainer,.element-container):has(:is(style#langace-base-theme,style#langace-dark-theme)) {
+        display: none !important;
+    }
+    .stApp .st-key-header_shell { margin: 0 0 12px !important; padding: 0 !important; }
+    .stApp .st-key-header_shell .lang-header {
+        display: flex !important;
+        flex-direction: row !important;
+        min-height: 68px !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 10px 12px !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+    .stApp .st-key-header_shell .lang-header-brand { align-self: center !important; text-align: center !important; margin: 0 auto !important; }
+    .stApp .st-key-header_shell .lang-brand { font-size: 35px !important; }
+    .stApp :is(.st-key-mobile_profile_summary,.st-key-mobile_nav,.st-key-mobile_technical_nav) {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 12px !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+        margin: 0 0 12px !important;
+        box-sizing: border-box;
+    }
+    .stApp .mobile-profile-card {
+        display: flex; align-items: center; gap: 12px;
+        padding: 12px; border-radius: 16px;
+        background: var(--dark-surface,#FFFFFFD9);
+        border: 1px solid var(--dark-border,#D8D4F7);
+        box-shadow: 0 3px 12px rgba(42,39,110,.06);
+    }
+    .stApp .mobile-profile-avatar {
+        display: flex; align-items: center; justify-content: center;
+        flex: 0 0 56px; width: 56px; height: 56px; border-radius: 50%;
+        overflow: hidden; border: 2px solid var(--dark-border,#FFF);
+        background: var(--dark-input,#E0DBFF);
+    }
+    .stApp .mobile-profile-avatar svg { stroke: var(--dark-text,#25285E); }
+    .stApp .mobile-profile-copy { flex: 1; min-width: 0; }
+    .stApp .mobile-profile-copy strong { display: block; font-size: 16px; color: var(--dark-text,#25285E); overflow-wrap: anywhere; }
+    .stApp .mobile-profile-copy span { display: block; font-size: 13px; color: var(--dark-muted,#656B94); }
+    .stApp .mobile-profile-progress-track { height: 7px; }
+    .stApp .mobile-profile-progress-track span { height: 100%; }
+    .stApp :is(.st-key-mobile_nav,.st-key-mobile_technical_nav) {
+        padding: 14px !important; border-radius: 15px !important;
+        border: 1px solid var(--dark-border,#D8D4F7) !important;
+        background: var(--dark-surface,#FFFFFFDF) !important;
+    }
+    .stApp :is(.st-key-mobile_nav,.st-key-mobile_technical_nav) [data-testid="stVerticalBlock"] { gap: 12px !important; }
+    .stApp .st-key-mobile_nav [data-testid="stSelectbox"] { margin-bottom: 10px !important; }
+    /* Растягиваем только обычные кнопки Streamlit, не стрелку selectbox. */
+    .stApp :is(.st-key-mobile_nav,.st-key-mobile_technical_nav) [data-testid="stButton"] button { min-height: 44px !important; width: 100% !important; }
+    /* Обычные колонки складываются вертикально. Специальные группы ниже
+       сохраняют компактную сетку, когда для неё достаточно места. */
+    .stApp [data-testid="stHorizontalBlock"] {
+        display: grid !important;
+        grid-template-columns: minmax(0,1fr);
+        gap: .85rem !important;
+        width: 100% !important; min-width: 0 !important; max-width: 100% !important;
+    }
+    .stApp [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
+        flex: none !important; width: 100% !important; min-width: 0 !important;
+        max-width: 100% !important; box-sizing: border-box !important;
+        justify-self: stretch !important;
+    }
+    .stApp :is(.st-key-lesson_grid,.st-key-test_grid)[data-testid="stVerticalBlock"],
+    .stApp :is(.st-key-lesson_grid,.st-key-test_grid):not([data-testid="stVerticalBlock"]) > [data-testid="stVerticalBlock"],
+    .stApp :is(.st-key-lesson_grid,.st-key-test_grid):not([data-testid="stVerticalBlock"]) > [data-testid="stVerticalBlockBorderWrapper"] > [data-testid="stVerticalBlock"] {
+        grid-template-columns: repeat(2,minmax(0,1fr)); gap: .75rem !important;
+    }
+    /* В каждой карточке текст слева, иллюстрация справа, кнопка снизу. */
+    .stApp :is([class*="st-key-catalog_"],[class*="st-key-test_card_"]) [data-testid="stHorizontalBlock"] {
+        grid-template-columns: minmax(0,1fr) minmax(0,30%) !important; gap: 8px !important; align-items: center !important;
+    }
+    .stApp :is([class*="st-key-catalog_"],[class*="st-key-test_card_"]) [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:first-child {
+        flex: none !important; width: 100% !important; min-width: 0 !important;
+    }
+    .stApp :is([class*="st-key-catalog_"],[class*="st-key-test_card_"]) [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:last-child {
+        flex: none !important; width: 100% !important; min-width: 0 !important;
+    }
+    .stApp :is([class*="st-key-catalog_"],[class*="st-key-test_card_"]) [data-testid="stImage"] img {
+        width: 100% !important; max-width: 125px !important; height: auto !important; object-fit: contain !important;
+    }
+    .stApp :is([class*="st-key-catalog_"],[class*="st-key-test_card_"]) :is(h3,.test-card-title) {
+        display: block !important; min-height: 0 !important; overflow: visible !important;
+        -webkit-line-clamp: unset !important; overflow-wrap: anywhere; font-size: 17px !important; line-height: 1.35 !important;
+    }
+    .stApp :is([class*="st-key-catalog_"],[class*="st-key-test_card_"]) :is(.catalog-category,.test-card-category) { overflow-wrap: anywhere; }
+    .stApp :is([class*="st-key-catalog_"],[class*="st-key-test_card_"]) [data-testid="stVerticalBlockBorderWrapper"] { min-height: 0 !important; }
+    .stApp :is(.st-key-test_grid,.st-key-lesson_grid) :is([class*="st-key-test_card_"],[class*="st-key-catalog_"]) [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
+        min-width: 0 !important; width: 100% !important; max-width: 100% !important;
+    }
+    /* На странице теста оставляем 5 кнопок вопросов в строке. */
+    .stApp .st-key-quiz_question_nav [data-testid="stHorizontalBlock"] { grid-template-columns: repeat(5,minmax(0,1fr)) !important; gap: 5px !important; }
+    .stApp .st-key-quiz_question_nav [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
+        flex: none !important; width: 100% !important; min-width: 0 !important;
+    }
+    .stApp .st-key-quiz_question_nav button { min-height: 44px !important; padding: 4px 2px !important; font-size: 13px !important; white-space: nowrap !important; }
+    .stApp .st-key-quiz_step_controls [data-testid="stHorizontalBlock"] { grid-template-columns: repeat(2,minmax(0,1fr)) !important; gap: 8px !important; }
+    .stApp .st-key-quiz_step_controls [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] { flex: none !important; width: 100% !important; min-width: 0 !important; }
+    /* Форма входа занимает всю ширину; скрываем также пустую колонку. */
+    .stApp [data-testid="stColumn"]:has(.st-key-auth_illustration) { display: none !important; }
+    .stApp [data-testid="stColumn"]:has(.st-key-auth_form_card) { flex: 1 1 100% !important; width: 100% !important; }
+    .stApp .st-key-auth_form_card { max-width: 650px !important; margin-inline: auto !important; }
+    /* Текст и элементы ввода не должны расширять страницу. */
+    .stApp :is([data-testid="stMarkdownContainer"],[data-testid="stText"],.lang-profile-email) { overflow-wrap: anywhere; min-width: 0; }
+    .stApp [data-testid="stText"] pre { white-space: pre-wrap !important; overflow-wrap: anywhere !important; }
+    .stApp :is([data-testid="stTable"],[data-testid="stDataFrame"],[data-testid="stCodeBlock"]) { max-width: 100% !important; overflow-x: auto !important; }
+    .stApp :is(audio,img,iframe) { max-width: 100%; }
+    .stApp :is(input,textarea,[role="combobox"]) { font-size: 16px !important; }
+    .stApp :is([data-testid="stButton"],[data-testid="stFormSubmitButton"]) button { min-height: 44px !important; white-space: normal; }
+    .stApp [data-testid="stMetricLabel"] p { white-space: normal !important; overflow-wrap: anywhere; }
+    .stApp .home-hero { min-height: 0 !important; gap: 12px !important; }
+    .stApp .home-hero-art { min-width: 0 !important; min-height: 0 !important; }
+    .stApp .home-hero-art img { width: 100% !important; height: auto !important; min-height: 0 !important; max-height: 205px !important; object-fit: contain !important; }
+}
+@media (max-width: 700px) {
+    .stApp :is(.st-key-lesson_grid,.st-key-test_grid)[data-testid="stVerticalBlock"],
+    .stApp :is(.st-key-lesson_grid,.st-key-test_grid):not([data-testid="stVerticalBlock"]) > [data-testid="stVerticalBlock"],
+    .stApp :is(.st-key-lesson_grid,.st-key-test_grid):not([data-testid="stVerticalBlock"]) > [data-testid="stVerticalBlockBorderWrapper"] > [data-testid="stVerticalBlock"] {
+        grid-template-columns: minmax(0,1fr);
+    }
+    .stApp .home-hero { flex-direction: column !important; align-items: stretch !important; padding: 16px !important; }
+    .stApp .home-hero-copy,.stApp .home-hero-art { flex: 0 1 auto !important; width: 100% !important; }
+    .stApp .home-hero h2 { font-size: clamp(23px,6vw,30px) !important; }
+    .stApp .home-hero p { font-size: 14px !important; line-height: 1.5; }
+    .stApp h1 { font-size: clamp(24px,6vw,30px) !important; }
+}
+
+/* Адаптивные сетки главной страницы.
+   Количество колонок определяется шириной экрана. */
+:is(.st-key-home_stats_layout,.st-key-home_dashboard_layout,.st-key-home_continue_layout,.st-key-home_category_layout) {
+    display: grid !important;
+    width: 100% !important; max-width: 100% !important; min-width: 0 !important;
+    gap: 1rem !important; align-items: start !important;
+    box-sizing: border-box !important;
+}
+.st-key-home_stats_layout, .st-key-home_continue_layout { grid-template-columns: repeat(3,minmax(0,1fr)) !important; }
+.st-key-home_dashboard_layout { grid-template-columns: minmax(0,2.55fr) minmax(0,1fr) !important; }
+.st-key-home_category_layout { grid-template-columns: repeat(5,minmax(0,1fr)) !important; }
+:is(.st-key-home_stats_layout,.st-key-home_dashboard_layout,.st-key-home_continue_layout,.st-key-home_category_layout) > * {
+    width: 100% !important; max-width: 100% !important; min-width: 0 !important;
+    box-sizing: border-box !important;
+}
+:is(.st-key-home_dashboard_main,.st-key-home_dashboard_side) {
+    width: 100% !important; max-width: 100% !important; min-width: 0 !important;
+}
+/* Скрытие контейнеров мобильной навигации на широких экранах. */
+@media (min-width: 1101px) {
+    :is(.st-key-mobile_profile_summary,.st-key-mobile_nav,.st-key-mobile_technical_nav),
+    :is([data-testid="stLayoutWrapper"],[data-testid="stVerticalBlockBorderWrapper"]):has(> :is(.st-key-mobile_profile_summary,.st-key-mobile_nav,.st-key-mobile_technical_nav)) { display: none !important; }
+    [data-testid="stSidebar"] { display: flex !important; visibility: visible !important; opacity: 1 !important; transform: none !important; margin-left: 0 !important; left: 0 !important; min-width: 258px !important; max-width: 258px !important; width: 258px !important; flex: 0 0 258px !important; }
+    [data-testid="stSidebar"] > div, [data-testid="stSidebarContent"], [data-testid="stSidebarUserContent"] { visibility: visible !important; opacity: 1 !important; transform: none !important; }
+}
+@media (max-width: 1100px) {
+    /* Отступы основной области при адаптивном отображении. */
+    :is(.block-container,[data-testid="stMainBlockContainer"]) { padding-top: 10px !important; }
+    .st-key-header_shell { margin: 0 !important; }
+    .st-key-header_shell .lang-header { margin: 0 !important; min-height: 64px !important; }
+    /* Отступы на реальных внешних обёртках, а также на самих блоках. */
+    :is([data-testid="stLayoutWrapper"],[data-testid="stVerticalBlockBorderWrapper"]):has(> :is(.st-key-mobile_profile_summary,.st-key-mobile_nav,.st-key-mobile_technical_nav)) { margin: 0 0 12px !important; width: 100% !important; min-width: 0 !important; max-width: 100% !important; }
+    .stApp :is(.st-key-mobile_profile_summary,.st-key-mobile_nav,.st-key-mobile_technical_nav) { display: flex !important; flex-direction: column !important; gap: 12px !important; margin: 0 !important; }
+    .stApp :is(.st-key-mobile_nav,.st-key-mobile_technical_nav) { padding: 14px !important; }
+    .stApp .st-key-mobile_nav [data-testid="stSelectbox"] { margin-bottom: 8px !important; }
+    .stApp .st-key-mobile_nav [data-testid="stButton"] { margin-top: 4px !important; }
+    .st-key-home_dashboard_layout { grid-template-columns: minmax(0,1fr) !important; gap: 1rem !important; }
+    .st-key-home_dashboard_layout .section-heading { display: flex !important; flex-wrap: wrap !important; gap: 6px 12px !important; margin: 12px 0 6px !important; }
+    .st-key-home_dashboard_layout .section-heading h3 { font-size: 21px !important; line-height: 1.3 !important; margin: 0 !important; }
+    .st-key-home_dashboard_layout .section-heading span { font-size: 14px !important; }
+    .st-key-home_dashboard_layout [data-testid="stCaptionContainer"] p { font-size: 14px !important; color: var(--dark-muted,#656B94) !important; }
+    .st-key-home_category_layout { grid-template-columns: repeat(6,minmax(0,1fr)) !important; align-items: stretch !important; }
+    .st-key-home_category_layout > * { grid-column: span 2; }
+    .st-key-home_category_layout > *:nth-child(n+4) { grid-column: span 3; }
+    .st-key-home_category_layout [class*="st-key-home_category_"]:not(.st-key-home_category_layout):not([class*="_btn_"]) { width: 100% !important; height: 100% !important; min-width: 0 !important; padding: 12px !important; box-sizing: border-box !important; }
+    .st-key-home_category_layout .home-category-icon { margin: 4px auto 8px !important; width: 58px !important; height: 58px !important; }
+    .st-key-home_category_layout .home-category-title { display: flex !important; align-items: center; justify-content: center; text-align: center !important; min-height: 2.7em; width: 100%; font-size: 15px !important; line-height: 1.35 !important; word-break: normal !important; overflow-wrap: normal !important; white-space: normal !important; }
+    .st-key-home_category_layout button { width: 100% !important; min-height: 44px !important; min-width: 0 !important; padding: 8px 4px !important; }
+    .st-key-home_category_layout button p { font-size: 14px !important; white-space: nowrap !important; word-break: normal !important; overflow-wrap: normal !important; }
+    .st-key-home_continue_layout .home-module-title { min-height: 0 !important; font-size: 16px !important; line-height: 1.4 !important; overflow-wrap: break-word !important; }
+}
+@media (max-width: 700px) {
+    .st-key-home_stats_layout,.st-key-home_continue_layout { grid-template-columns: minmax(0,1fr) !important; }
+    .st-key-home_category_layout { grid-template-columns: repeat(2,minmax(0,1fr)) !important; }
+    .st-key-home_category_layout > *, .st-key-home_category_layout > *:nth-child(n+4) { grid-column: auto; }
+    .st-key-home_category_layout > *:last-child { grid-column: 1 / -1; }
+    .st-key-home_dashboard_layout .section-heading { flex-direction: column !important; align-items: flex-start !important; }
+}
+@media (max-width: 360px) {
+    .st-key-home_category_layout { grid-template-columns: minmax(0,1fr) !important; }
+    .st-key-home_category_layout > * { grid-column: auto !important; }
+}
+
+@media (max-width:1100px) {
+    [data-testid="stSidebar"], [data-testid="stSidebarCollapsedControl"], [data-testid="stSidebarCollapseButton"] {display:none !important;}
+    [data-testid="stMain"] { width:100% !important; min-width:0 !important; flex:1 1 100% !important; margin:0 !important; }
+    [data-testid="stMainBlockContainer"], .block-container { max-width:100% !important; width:100% !important; padding:10px clamp(12px,2.2vw,24px) 2rem !important; box-sizing:border-box !important; }
+    :is(.st-key-mobile_profile_summary,.st-key-mobile_nav,.st-key-mobile_technical_nav) { display:flex !important; flex-direction:column !important; width:100% !important; gap:12px !important; }
+}
+/* Вертикальное расстояние независимо от gap родительского Streamlit-блока. */
+@media (max-width:1100px) {
+    .stApp [data-testid="stMain"] :is(.block-container,[data-testid="stMainBlockContainer"]) { padding-top: 10px !important; }
+    .stApp .st-key-mobile_profile_summary .mobile-profile-card { margin-bottom: 12px !important; }
+    .stApp .st-key-mobile_nav [data-testid="stSelectbox"] { padding-bottom: 8px !important; }
+    .stApp .st-key-mobile_nav [data-testid="stButton"] { padding-top: 4px !important; }
+}
+
+/* Мобильный selectbox: Streamlit >= 1.59 использует React Aria.
+   Внутри группы находятся текстовое поле и отдельная кнопка открытия.
+   Правила действуют только на мобильную навигацию. */
+@media (max-width: 1100px) {
+    .stApp .st-key-mobile_nav [data-testid="stSelectbox"] {
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+    }
+    .stApp .st-key-mobile_nav [data-testid="stSelectbox"] :is(.react-aria-ComboBox, [role="group"]:has(> input[role="combobox"])) {
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+    }
+    /* Группа поля и стрелки. Не затрагиваем меню вариантов. */
+    .stApp .st-key-mobile_nav [data-testid="stSelectbox"] div:has(> input[role="combobox"]):has(> button) {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        min-height: 44px !important;
+        box-sizing: border-box !important;
+        padding: 0 !important;
+        gap: 0 !important;
+        background: var(--dark-input, #EDE9FC) !important;
+        color: var(--dark-text, #25285E) !important;
+        border: 1px solid var(--dark-border, #D2CFF2) !important;
+        border-radius: 10px !important;
+    }
+    .stApp .st-key-mobile_nav [data-testid="stSelectbox"] input[role="combobox"] {
+        flex: 1 1 0% !important;
+        width: 0 !important;
+        min-width: 0 !important;
+        max-width: none !important;
+        min-height: 42px !important;
+        box-sizing: border-box !important;
+        padding: 0 12px !important;
+        margin: 0 !important;
+        border: 0 !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        background: transparent !important;
+        color: var(--dark-text, #25285E) !important;
+        -webkit-text-fill-color: var(--dark-text, #25285E) !important;
+        text-align: left !important;
+        font-size: 16px !important;
+    }
+    /* Стрелка занимает только 44 px и находится у правого края. */
+    .stApp .st-key-mobile_nav [data-testid="stSelectbox"] button {
+        display: inline-flex !important;
+        flex: 0 0 44px !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: 44px !important;
+        min-width: 44px !important;
+        max-width: 44px !important;
+        min-height: 42px !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        border: 0 !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        background: transparent !important;
+        color: var(--dark-text, #25285E) !important;
+    }
+    .stApp .st-key-mobile_nav [data-testid="stSelectbox"] button svg {
+        width: 22px !important;
+        height: 22px !important;
+        flex-shrink: 0 !important;
+        color: inherit !important;
+    }
+    .stApp .st-key-mobile_nav [data-testid="stSelectbox"] div:has(> input[role="combobox"]):has(> button):focus-within {
+        outline: 2px solid #9182D9;
+        outline-offset: 1px;
+    }
+    /* Совместимость со старыми версиями Streamlit на BaseWeb. */
+    .stApp .st-key-mobile_nav [data-baseweb="select"] > div {
+        background: var(--dark-input, #EDE9FC) !important;
+        color: var(--dark-text, #25285E) !important;
+    }
+    .stApp .st-key-mobile_nav [data-baseweb="select"] input {
+        background: transparent !important;
+    }
+}
+
+
+/* Авторизация на ПК: высота формы определяет высоту обеих колонок.
+   На телефонах и планшетах иллюстрация скрывается. */
+@media (min-width: 1101px) {
+    .stApp [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] .st-key-auth_form_card):has(> [data-testid="stColumn"] .st-key-auth_illustration) {
+        align-items: stretch !important;
+    }
+    /* Иллюстрация не участвует в расчёте высоты строки: её определяет форма. */
+    .stApp [data-testid="stColumn"]:has(.st-key-auth_illustration) {
+        position: relative !important;
+        align-self: stretch !important;
+        min-height: 0 !important;
+    }
+    /* Вложенные служебные обёртки не должны становиться отдельными
+       containing blocks для абсолютно позиционированной иллюстрации. */
+    .stApp [data-testid="stColumn"]:has(.st-key-auth_illustration) :has(.auth-art-card) {
+        position: static !important;
+        min-height: 0 !important;
+    }
+    .stApp [data-testid="stColumn"]:has(.st-key-auth_illustration) .auth-art-card {
+        position: absolute !important;
+        inset: 0 !important;
+        width: 100% !important;
+        height: 100% !important;
+        min-height: 0 !important;
+        box-sizing: border-box !important;
+    }
+    .stApp .st-key-auth_illustration .auth-art-image img {
+        display: block !important;
+        width: 100% !important;
+        height: 100% !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        object-fit: cover !important;
+        object-position: center !important;
+    }
+}

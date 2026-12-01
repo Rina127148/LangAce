@@ -1,0 +1,2733 @@
+
+/* Основная цветовая палитра приложения */
+:root {
+    --lavender: #B8BBDD;
+    --blue: #95AFD5;
+    --dark-purple: #19142D;
+    --dusty-rose: #C69489;
+    --dark-burgundy: #370505;
+    --burgundy: #71383E;
+    --background: #FAF9FC;
+}
+
+/* Основная область приложения */
+.block-container {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+/* Боковая панель */
+[data-testid="stSidebar"] {
+    background: linear-gradient(
+        180deg,
+        #E8E7F2 0%,
+        #CDD0E8 100%
+    );
+
+    border-right: 1px solid #B8BBDD;
+}
+
+/* Главные заголовки */
+h1 {
+    color: #19142D !important;
+    font-weight: 750 !important;
+    letter-spacing: -1px;
+}
+
+/* Заголовки разделов */
+h2, h3 {
+    color: #19142D !important;
+    letter-spacing: -0.4px;
+}
+
+/* Карточки учебных модулей и рекомендаций */
+[data-testid="stVerticalBlockBorderWrapper"]
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-radius: 18px;
+}
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-radius: 18px;
+}
+
+/* Контейнеры с рамками */
+[data-testid="stVerticalBlock"][style*="border"] {
+    background-color: #F0EFF7;
+    border-color: #B8BBDD !important;
+    border-radius: 18px !important;
+    box-shadow: 0 3px 12px rgba(25, 20, 45, 0.05);
+}
+
+/* Карточки числовых показателей */
+[data-testid="stMetric"] {
+    background-color: #E8E7F2;
+    border: 1px solid #B8BBDD;
+    border-radius: 16px;
+    padding: 18px;
+}
+
+/* Значения числовых показателей */
+[data-testid="stMetricValue"] {
+    color: #19142D;
+    font-weight: 700;
+}
+
+/* Обычные кнопки */
+.stButton button {
+    background-color: #E8E7F2;
+    color: #19142D;
+    border: 1px solid #B8BBDD;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+/* Кнопки при наведении курсора */
+.stButton button:hover {
+    background-color: #B8BBDD;
+    color: #19142D;
+    border-color: #95AFD5;
+}
+
+/* Основные кнопки */
+button[kind="primary"] {
+    background-color: #71383E !important;
+    color: #FFFFFF !important;
+    border-radius: 12px !important;
+    border: none !important;
+}
+
+button[kind="primary"]:hover {
+    background-color: #370505 !important;
+}
+
+/* Индикаторы прогресса */
+.stProgress > div > div > div > div {
+    background: linear-gradient(
+        90deg,
+        #95AFD5,
+        #71383E
+    );
+}
+
+/* Информационные сообщения */
+[data-testid="stAlert"] {
+    border-radius: 12px;
+}
+
+/* Поля ввода */
+[data-baseweb="input"],
+[data-baseweb="select"] {
+    border-radius: 12px;
+}
+
+/* Разделительные линии */
+hr {
+    border-color: #B8BBDD !important;
+    opacity: 0.55;
+}
+
+/* Таблицы */
+[data-testid="stDataFrame"] {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Пункты бокового меню */
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    padding: 10px 12px;
+    border-radius: 10px;
+    margin-bottom: 4px;
+    transition: background-color 0.2s ease;
+}
+
+/* Наведение на пункт меню */
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background-color: #E8E7F2;
+}
+
+/* Активный пункт меню */
+[data-testid="stSidebar"] label:has(input:checked) {
+    background-color: #B8BBDD;
+    font-weight: 600;
+}
+
+/* Размер текста пунктов меню */
+[data-testid="stSidebar"] [role="radiogroup"] p {
+    font-size: 15px;
+}
+
+/* Цвет подписей и пояснений */
+[data-testid="stCaptionContainer"] {
+    color: #625C75;
+}
+
+/* Выделение полей при навигации с клавиатуры */
+button:focus-visible {
+    outline: 2px solid #71383E;
+    outline-offset: 3px;
+}
+
+
+/* ========================================
+   ЦВЕТНЫЕ КАРТОЧКИ КАТАЛОГА
+   ======================================== */
+
+/* Общий стиль карточек каталога */
+[class*="st-key-catalog_"] {
+    border-radius: 16px !important;
+    border: 1px solid #B8BBDD !important;
+    box-shadow: 0 4px 12px rgba(25, 20, 45, 0.06);
+    transition: box-shadow 0.2s ease;
+}
+
+/* Эффект при наведении */
+[class*="st-key-catalog_"]:hover {
+    box-shadow: 0 6px 18px rgba(38, 59, 100, 0.14);
+}
+
+/* Грамматика */
+[class*="st-key-catalog_grammar_"] {
+    background-color: #DFDEF0 !important;
+}
+
+/* Лексика */
+[class*="st-key-catalog_vocabulary_"] {
+    background-color: #DCE6F4 !important;
+}
+
+/* Аудирование */
+[class*="st-key-catalog_listening_"] {
+    background-color: #E0E3F2 !important;
+}
+
+/* Говорение */
+[class*="st-key-catalog_speaking_"] {
+    background-color: #EEDBD6 !important;
+}
+
+/* Чтение */
+[class*="st-key-catalog_reading_"] {
+    background-color: #D3DDED !important;
+}
+
+/* Письмо */
+[class*="st-key-catalog_writing_"] {
+    background-color: #E9DFEC !important;
+}
+
+/* Произношение */
+[class*="st-key-catalog_pronunciation_"] {
+    background-color: #E5D1CF !important;
+}
+
+/* Заголовки карточек каталога */
+[class*="st-key-catalog_"] h3 {
+    color: #19142D !important;
+    font-size: 21px !important;
+    line-height: 1.4 !important;
+}
+
+/* Тёмно-синие кнопки открытия уроков */
+[class*="st-key-catalog_"] button {
+    background-color: #263B64 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #263B64 !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+}
+
+/* Цвет кнопки при наведении */
+[class*="st-key-catalog_"] button:hover {
+    background-color: #19142D !important;
+    color: #FFFFFF !important;
+    border-color: #19142D !important;
+}
+
+
+/* ========================================
+   ВЕРХНЯЯ ПАНЕЛЬ LANGACE
+   ======================================== */
+
+.lang-header {
+    background-color: #263B64;
+    color: #FFFFFF;
+    border-radius: 16px;
+    padding: 18px 26px;
+    margin-bottom: 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    box-shadow: 0 4px 15px rgba(38, 59, 100, 0.15);
+}
+
+/* Название приложения */
+.lang-brand {
+    font-size: 25px;
+    font-weight: 750;
+    letter-spacing: 0.5px;
+    color: #FFFFFF;
+}
+
+/* Слоган */
+.lang-slogan {
+    font-size: 13px;
+    color: #D3DDED;
+    margin-top: 3px;
+}
+
+/* Правая часть шапки */
+.lang-header-right {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+/* Учебный прогресс */
+.lang-header-progress {
+    min-width: 130px;
+    font-size: 12px;
+    color: #E8E7F2;
+}
+
+.lang-progress-track {
+    height: 6px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 8px;
+}
+
+.lang-progress-fill {
+    height: 100%;
+    background-color: #B8BBDD;
+    border-radius: 10px;
+    transition: width 0.3s ease;
+}
+
+/* Разделительная линия */
+.lang-header-divider {
+    width: 1px;
+    height: 38px;
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* Блок пользовательского профиля */
+.lang-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.lang-avatar {
+    width: 42px;
+    height: 42px;
+    background-color: #B8BBDD;
+    color: #263B64;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lang-profile-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #FFFFFF;
+}
+
+.lang-profile-role {
+    font-size: 11px;
+    color: #D3DDED;
+}
+
+/* Адаптация для небольших экранов */
+@media (max-width: 700px) {
+    .lang-header {
+        padding: 16px;
+    }
+
+    .lang-header-right {
+        gap: 14px;
+        flex-wrap: wrap;
+    }
+
+    .lang-header-divider {
+        display: none;
+    }
+}
+
+/* Единые внешние отступы шапки без отрицательного смещения. */
+.lang-header {
+    margin: 0 0 14px 0;
+    padding: 20px 30px;
+    border-radius: 18px;
+}
+
+/* Размеры шрифтов */
+.lang-brand {
+    font-size: 28px;
+}
+
+.lang-slogan {
+    font-size: 15px;
+}
+
+.lang-header-progress {
+    min-width: 180px;
+    font-size: 14px;
+}
+
+.lang-profile-name {
+    font-size: 16px;
+}
+
+.lang-profile-role {
+    font-size: 13px;
+}
+
+.lang-avatar {
+    width: 46px;
+    height: 46px;
+}
+
+/* Убираем отрицательные отступы на узких экранах */
+@media (max-width: 1000px) {
+    .lang-header {
+        margin-left: 0;
+        margin-right: 0;
+        margin-top: 0;
+    }
+}
+
+
+/* ========================================
+   КЛИКАБЕЛЬНЫЙ ПРОФИЛЬ В ШАПКЕ
+   ======================================== */
+
+/* Контейнер шапки приложения. */
+.st-key-header_shell {
+    position: relative;
+    margin: 0 0 18px 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    gap: 0 !important;
+}
+
+/* Переносим внешние отступы на контейнер. */
+.st-key-header_shell .lang-header {
+    margin: 0 !important;
+}
+
+/* Область имени и аватара. */
+.st-key-header_shell .lang-profile {
+    width: 210px;
+    flex: 0 0 210px;
+    box-sizing: border-box;
+}
+
+/* Располагаем кнопку поверх области профиля. */
+.st-key-header_profile_hit {
+    position: absolute !important;
+    top: 50%;
+    right: 30px;
+    transform: translateY(-50%);
+    width: 210px !important;
+    z-index: 10;
+}
+
+/* Прозрачная кнопка поверх аватара и имени. */
+.st-key-header_profile_hit button {
+    width: 100% !important;
+    height: 60px !important;
+    background: transparent !important;
+    border: 1px solid transparent !important;
+    border-radius: 12px !important;
+    color: transparent !important;
+    box-shadow: none !important;
+    cursor: pointer !important;
+    transition: background 0.2s ease;
+}
+
+.st-key-header_profile_hit button * {
+    color: transparent !important;
+}
+
+/* Подсветка при наведении. */
+.st-key-header_profile_hit button:hover {
+    background: rgba(255, 255, 255, 0.12) !important;
+    border-color: rgba(255, 255, 255, 0.25) !important;
+}
+
+/* Подсветка при управлении с клавиатуры. */
+.st-key-header_profile_hit button:focus-visible {
+    outline: 2px solid #B8BBDD !important;
+}
+
+/* Адаптация для узких экранов. */
+@media (max-width: 768px) {
+
+    .st-key-header_shell {
+        margin: 0;
+        width: 100% !important;
+    }
+
+    /* На телефоне профиль открывается из мобильной навигации.
+       Прозрачная кнопка поверх шапки не нужна. */
+    .st-key-header_profile_hit {
+        display: none !important;
+    }
+}
+
+
+
+/* ========================================
+   ЦВЕТОВОЕ ОФОРМЛЕНИЕ КАРТОЧЕК
+   ======================================== */
+
+/* Общие стили карточек каталога. */
+.stApp [class*="st-key-catalog_"] {
+    border-radius: 18px !important;
+    border-width: 1px !important;
+    border-style: solid !important;
+    box-shadow: 0 5px 16px rgba(35, 40, 75, 0.10) !important;
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease !important;
+}
+
+/* Небольшой подъём карточки при наведении. */
+.stApp [class*="st-key-catalog_"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 22px rgba(35, 40, 75, 0.16) !important;
+}
+
+/* Грамматика — лавандовый. */
+.stApp [class*="st-key-catalog_grammar_"] {
+    background: linear-gradient(135deg, #F0EDFF 0%, #E1DAFA 100%) !important;
+    border-color: #C9BDF4 !important;
+    border-left: 6px solid #8975D6 !important;
+}
+
+/* Лексика — мятный. */
+.stApp [class*="st-key-catalog_vocabulary_"] {
+    background: linear-gradient(135deg, #EAF8F0 0%, #D5EFDF 100%) !important;
+    border-color: #B9DDC9 !important;
+    border-left: 6px solid #4F9C78 !important;
+}
+
+/* Аудирование — голубой. */
+.stApp [class*="st-key-catalog_listening_"] {
+    background: linear-gradient(135deg, #EAF5FF 0%, #D4E9FA 100%) !important;
+    border-color: #B8D8F0 !important;
+    border-left: 6px solid #4C8FC4 !important;
+}
+
+/* Говорение — коралловый. */
+.stApp [class*="st-key-catalog_speaking_"] {
+    background: linear-gradient(135deg, #FFF0EA 0%, #F8DDD3 100%) !important;
+    border-color: #F2C7B8 !important;
+    border-left: 6px solid #D98267 !important;
+}
+
+/* Чтение — нежно-синий. */
+.stApp [class*="st-key-catalog_reading_"] {
+    background: linear-gradient(135deg, #EDF1FF 0%, #DCE5FC 100%) !important;
+    border-color: #C4D1F4 !important;
+    border-left: 6px solid #6686C8 !important;
+}
+
+/* Письмо — розовый. */
+.stApp [class*="st-key-catalog_writing_"] {
+    background: linear-gradient(135deg, #FCEEF5 0%, #F4DCE9 100%) !important;
+    border-color: #EBC6D9 !important;
+    border-left: 6px solid #C46C99 !important;
+}
+
+/* Произношение — тёплый песочный. */
+.stApp [class*="st-key-catalog_pronunciation_"] {
+    background: linear-gradient(135deg, #FFF6E7 0%, #F3E5C9 100%) !important;
+    border-color: #E9D3A8 !important;
+    border-left: 6px solid #B88A3D !important;
+}
+
+/* Контрастные заголовки и подписи внутри карточек. */
+.stApp [class*="st-key-catalog_"] h1,
+.stApp [class*="st-key-catalog_"] h2,
+.stApp [class*="st-key-catalog_"] h3,
+.stApp [class*="st-key-catalog_"] h4 {
+    color: #211D38 !important;
+}
+
+.stApp [class*="st-key-catalog_"] [data-testid="stCaptionContainer"],
+.stApp [class*="st-key-catalog_"] [data-testid="stCaptionContainer"] p {
+    color: #514B68 !important;
+}
+
+/* 	Оформление кнопки открытия темы. */
+.stApp [class*="st-key-catalog_"] [data-testid="stButton"] button {
+    background: #263B64 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #263B64 !important;
+    border-radius: 11px !important;
+    font-weight: 650 !important;
+    transition: background 0.2s ease, transform 0.2s ease !important;
+}
+
+.stApp [class*="st-key-catalog_"] [data-testid="stButton"] button:hover {
+    background: #354F7D !important;
+    border-color: #354F7D !important;
+    transform: translateY(-1px);
+}
+
+
+
+/* ========================================
+   LANGACE: ОКРАСКА ВНУТРЕННЕЙ РАМКИ КАРТОЧКИ
+   Streamlit st.container(border=True)
+   ======================================== */
+
+/* Streamlit рисует фон карточки во вложенной рамке.
+   Поэтому задаём цвет и внешнему контейнеру, и видимой рамке. */
+
+.stApp [class*="st-key-catalog_grammar_"] > [data-testid="stVerticalBlockBorderWrapper"],
+.stApp [class*="st-key-catalog_grammar_"] [data-testid="stVerticalBlockBorderWrapper"],
+.stApp [data-testid="stVerticalBlockBorderWrapper"]:has([class*="st-key-catalog_grammar_"]) {
+    background: linear-gradient(135deg, #F0EDFF 0%, #E1DAFA 100%) !important;
+    border: 1px solid #C9BDF4 !important;
+    border-left: 6px solid #8975D6 !important;
+    border-radius: 18px !important;
+}
+
+.stApp [class*="st-key-catalog_vocabulary_"] > [data-testid="stVerticalBlockBorderWrapper"],
+.stApp [class*="st-key-catalog_vocabulary_"] [data-testid="stVerticalBlockBorderWrapper"],
+.stApp [data-testid="stVerticalBlockBorderWrapper"]:has([class*="st-key-catalog_vocabulary_"]) {
+    background: linear-gradient(135deg, #EAF8F0 0%, #D5EFDF 100%) !important;
+    border: 1px solid #B9DDC9 !important;
+    border-left: 6px solid #4F9C78 !important;
+    border-radius: 18px !important;
+}
+
+.stApp [class*="st-key-catalog_listening_"] > [data-testid="stVerticalBlockBorderWrapper"],
+.stApp [class*="st-key-catalog_listening_"] [data-testid="stVerticalBlockBorderWrapper"],
+.stApp [data-testid="stVerticalBlockBorderWrapper"]:has([class*="st-key-catalog_listening_"]) {
+    background: linear-gradient(135deg, #EAF5FF 0%, #D4E9FA 100%) !important;
+    border: 1px solid #B8D8F0 !important;
+    border-left: 6px solid #4C8FC4 !important;
+    border-radius: 18px !important;
+}
+
+.stApp [class*="st-key-catalog_speaking_"] > [data-testid="stVerticalBlockBorderWrapper"],
+.stApp [class*="st-key-catalog_speaking_"] [data-testid="stVerticalBlockBorderWrapper"],
+.stApp [data-testid="stVerticalBlockBorderWrapper"]:has([class*="st-key-catalog_speaking_"]) {
+    background: linear-gradient(135deg, #FFF0EA 0%, #F8DDD3 100%) !important;
+    border: 1px solid #F2C7B8 !important;
+    border-left: 6px solid #D98267 !important;
+    border-radius: 18px !important;
+}
+
+.stApp [class*="st-key-catalog_reading_"] > [data-testid="stVerticalBlockBorderWrapper"],
+.stApp [class*="st-key-catalog_reading_"] [data-testid="stVerticalBlockBorderWrapper"],
+.stApp [data-testid="stVerticalBlockBorderWrapper"]:has([class*="st-key-catalog_reading_"]) {
+    background: linear-gradient(135deg, #EDF1FF 0%, #DCE5FC 100%) !important;
+    border: 1px solid #C4D1F4 !important;
+    border-left: 6px solid #6686C8 !important;
+    border-radius: 18px !important;
+}
+
+.stApp [class*="st-key-catalog_writing_"] > [data-testid="stVerticalBlockBorderWrapper"],
+.stApp [class*="st-key-catalog_writing_"] [data-testid="stVerticalBlockBorderWrapper"],
+.stApp [data-testid="stVerticalBlockBorderWrapper"]:has([class*="st-key-catalog_writing_"]) {
+    background: linear-gradient(135deg, #FCEEF5 0%, #F4DCE9 100%) !important;
+    border: 1px solid #EBC6D9 !important;
+    border-left: 6px solid #C46C99 !important;
+    border-radius: 18px !important;
+}
+
+.stApp [class*="st-key-catalog_pronunciation_"] > [data-testid="stVerticalBlockBorderWrapper"],
+.stApp [class*="st-key-catalog_pronunciation_"] [data-testid="stVerticalBlockBorderWrapper"],
+.stApp [data-testid="stVerticalBlockBorderWrapper"]:has([class*="st-key-catalog_pronunciation_"]) {
+    background: linear-gradient(135deg, #FFF6E7 0%, #F3E5C9 100%) !important;
+    border: 1px solid #E9D3A8 !important;
+    border-left: 6px solid #B88A3D !important;
+    border-radius: 18px !important;
+}
+
+/* Не перекрашиваем вложенные блоки контента поверх градиента. */
+.stApp [class*="st-key-catalog_"] [data-testid="stVerticalBlock"] {
+    background: transparent !important;
+}
+
+
+
+/* ==========================================
+   LANGACE — ЭЛЕМЕНТЫ КАТАЛОГА
+   СВЕТЛАЯ ТЕМА
+   ========================================== */
+
+/* Иконка и название категории */
+.stApp .catalog-category {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 15px;
+    color: #45405F;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+/* Отдельная подложка иконки */
+.stApp .catalog-category-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 13px;
+    font-size: 23px;
+    background: rgba(255, 255, 255, 0.65);
+    border: 1px solid rgba(100, 90, 140, 0.15);
+    box-shadow: 0 2px 7px rgba(25, 20, 45, 0.06);
+}
+
+/* Цветовые акценты иконок */
+.stApp [class*="st-key-catalog_grammar_"] .catalog-category-icon {
+    background: #DCD2F6;
+}
+
+.stApp [class*="st-key-catalog_vocabulary_"] .catalog-category-icon {
+    background: #CDE8D8;
+}
+
+.stApp [class*="st-key-catalog_listening_"] .catalog-category-icon {
+    background: #CDE4F7;
+}
+
+.stApp [class*="st-key-catalog_speaking_"] .catalog-category-icon {
+    background: #F1D1C8;
+}
+
+.stApp [class*="st-key-catalog_reading_"] .catalog-category-icon {
+    background: #D3DDF6;
+}
+
+.stApp [class*="st-key-catalog_writing_"] .catalog-category-icon {
+    background: #F0D3E3;
+}
+
+.stApp [class*="st-key-catalog_pronunciation_"] .catalog-category-icon {
+    background: #F0E0BC;
+}
+
+/* Статусы уроков */
+.stApp .catalog-status {
+    padding: 11px 15px;
+    margin: 12px 0;
+    border-radius: 11px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Пройденная тема */
+.stApp .catalog-status-done {
+    color: #287A55;
+    background: #D7F0E3;
+    border: 1px solid #B9E2CB;
+}
+
+/* Непройденная тема */
+.stApp .catalog-status-pending {
+    color: #69647D;
+    background: rgba(255, 255, 255, 0.42);
+    border: 1px solid rgba(150, 145, 180, 0.20);
+}
+
+/* Отступы заголовков карточек */
+.stApp [class*="st-key-catalog_"] h3 {
+    margin-top: 5px !important;
+    margin-bottom: 12px !important;
+    line-height: 1.45 !important;
+}
+
+/* Отступы дополнительных подписей */
+.stApp [class*="st-key-catalog_"] [data-testid="stCaptionContainer"] {
+    margin-bottom: 8px;
+}
+
+
+/* =========================================================
+   LANGACE — ЕДИНАЯ ВИЗУАЛЬНАЯ СИСТЕМА И АДАПТАЦИЯ
+   ========================================================= */
+
+:root {
+    --la-ink: #171B49;
+    --la-muted: #656B94;
+    --la-purple: #6257D9;
+    --la-lavender: #EAE8FF;
+    --la-border: #D7D4F7;
+    --la-card: rgba(255, 255, 255, 0.88);
+}
+
+/* Светлый фон и основная типографика. */
+.stApp,
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"] {
+    background:
+        radial-gradient(ellipse at 8% 0%, rgba(211, 207, 255, .48), transparent 34%),
+        linear-gradient(135deg, #FBFAFF 0%, #F1F0FF 52%, #FAF9FF 100%) !important;
+    color: var(--la-ink) !important;
+}
+
+.block-container {
+    max-width: 1600px;
+    padding-top: 1.35rem;
+    padding-bottom: 3rem;
+}
+
+.stApp h1,
+.stApp h2,
+.stApp h3,
+.stApp h4 {
+    color: var(--la-ink) !important;
+}
+
+/* Оформление верхней панели в светлой теме. */
+.lang-header {
+    background: linear-gradient(112deg, rgba(255,255,255,.97), #F0EEFF 65%, #E4E1FF) !important;
+    color: var(--la-ink) !important;
+    border: 1px solid #D9D5FF;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(57, 50, 130, .09);
+    padding: 17px 24px;
+}
+
+.lang-brand {
+    color: #24285F !important;
+    font-family: Georgia, "Times New Roman", serif !important;
+    font-size: 36px !important;
+    font-style: italic;
+    font-weight: 700 !important;
+    letter-spacing: -1.2px;
+}
+
+.lang-slogan,
+.lang-header-progress {
+    color: #686D9A !important;
+}
+
+.lang-profile-name {
+    color: #1C204F !important;
+}
+
+.lang-profile-role {
+    color: #777BA0 !important;
+}
+
+.lang-header-divider {
+    background-color: #C9C5ED !important;
+}
+
+.lang-progress-track {
+    background: #DCD9F0 !important;
+}
+
+.lang-progress-fill {
+    background: linear-gradient(90deg, #5B64C9, #9A7CF1) !important;
+}
+
+.lang-avatar {
+    background: #DCD8FF !important;
+    color: #25285E !important;
+}
+
+/* Панель навигации и карточки. */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #F0EEFF 0%, #E6E4FF 100%) !important;
+    border-right: 1px solid #D4D1F3 !important;
+}
+
+[data-testid="stSidebar"] h1 {
+    color: #25285E !important;
+    font-family: Georgia, "Times New Roman", serif !important;
+    font-style: italic;
+}
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-color: var(--la-border) !important;
+    border-radius: 18px !important;
+    box-shadow: 0 4px 14px rgba(42, 39, 110, .055);
+}
+
+[data-testid="stMetric"] {
+    background: linear-gradient(135deg, #FFFFFF, #F0EEFF) !important;
+    border: 1px solid var(--la-border) !important;
+    border-radius: 17px !important;
+    box-shadow: 0 4px 13px rgba(42, 39, 110, .055);
+}
+
+[data-testid="stMetricLabel"] p {
+    color: var(--la-muted) !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--la-ink) !important;
+    font-weight: 750 !important;
+}
+
+/* Оформление основных кнопок. */
+.stApp [data-testid="stButton"] button,
+.stApp [data-testid="stFormSubmitButton"] button {
+    min-height: 42px;
+    border-radius: 12px !important;
+    border: 1px solid #C9C7F0 !important;
+    color: #24285E !important;
+    background: linear-gradient(135deg, #F8F7FF, #EAE8FF) !important;
+    font-weight: 650 !important;
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.stApp [data-testid="stButton"] button:hover,
+.stApp [data-testid="stFormSubmitButton"] button:hover {
+    border-color: #8E88E8 !important;
+    box-shadow: 0 4px 12px rgba(84, 76, 190, .13);
+    transform: translateY(-1px);
+}
+
+.stApp [data-testid="stButton"] button[kind="primary"],
+.stApp [data-testid="stFormSubmitButton"] button[kind="primary"] {
+    color: #FFFFFF !important;
+    border: 1px solid #26396C !important;
+    background: linear-gradient(135deg, #344A82, #1E2E5C) !important;
+}
+
+.stApp [data-testid="stButton"] button[kind="primary"]:hover,
+.stApp [data-testid="stFormSubmitButton"] button[kind="primary"]:hover {
+    background: linear-gradient(135deg, #455A9B, #26396C) !important;
+}
+
+/* Поля ввода. */
+.stApp input,
+.stApp textarea,
+.stApp [data-baseweb="select"] > div {
+    border-radius: 12px !important;
+    border-color: #D2CFF2 !important;
+}
+
+/* Главный приветственный блок. */
+.home-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    min-height: 220px;
+    margin: 4px 0 22px;
+    padding: 28px 32px;
+    overflow: hidden;
+    border: 1px solid #D7D3FF;
+    border-radius: 24px;
+    background:
+        radial-gradient(circle at 78% 45%, rgba(181, 171, 255, .48), transparent 30%),
+        linear-gradient(115deg, #FFFFFF 0%, #F1EFFF 55%, #E1DEFF 100%);
+    box-shadow: 0 8px 25px rgba(57, 50, 130, .09);
+}
+
+.home-hero-copy {
+    flex: 1 1 58%;
+    min-width: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.home-hero-eyebrow {
+    color: #766DD4;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 9px;
+}
+
+.home-hero h2 {
+    margin: 0 0 8px;
+    color: #191D50 !important;
+    font-size: clamp(25px, 3vw, 38px);
+    line-height: 1.15;
+    font-weight: 800;
+}
+
+.home-hero p {
+    max-width: 650px;
+    margin: 0;
+    color: #666B91;
+    font-size: 16px;
+    line-height: 1.55;
+}
+
+.home-hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.home-hero-tags span {
+    padding: 7px 11px;
+    border: 1px solid #D8D4FF;
+    border-radius: 999px;
+    background: rgba(255,255,255,.72);
+    color: #4C4A91;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.home-hero-art {
+    flex: 0 1 34%;
+    min-width: 190px;
+    min-height: 150px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    background: linear-gradient(140deg, rgba(255,255,255,.58), rgba(211,205,255,.34));
+}
+
+.home-hero-art span {
+    position: absolute;
+    filter: drop-shadow(0 7px 8px rgba(63, 54, 139, .15));
+}
+
+.hero-plant { font-size: 54px; left: 8%; top: 3%; }
+.hero-laptop { font-size: 78px; left: 30%; top: 25%; }
+.hero-books { font-size: 55px; right: 4%; top: 10%; }
+.hero-mug { font-size: 38px; right: 17%; bottom: 0; }
+
+.section-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 22px 0 12px;
+}
+
+.section-heading h3 {
+    margin: 0;
+    color: #191D50 !important;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.section-heading span {
+    color: #777BA0;
+    font-size: 13px;
+}
+
+.home-module-icon,
+.home-category-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    margin: 2px 0 10px;
+    border-radius: 17px;
+    font-size: 31px;
+    background: #E7E3FF;
+}
+
+.home-module-icon.listening,
+.home-category-icon.listening { background: #FFE9DF; }
+.home-module-icon.vocabulary,
+.home-category-icon.vocabulary { background: #F7E4FF; }
+.home-module-icon.speaking,
+.home-category-icon.speaking { background: #DDF5E8; }
+.home-module-icon.reading,
+.home-category-icon.reading { background: #E1ECFF; }
+.home-module-icon.grammar,
+.home-category-icon.grammar { background: #E8E4FF; }
+
+.home-module-title {
+    min-height: 54px;
+    margin: 6px 0;
+    color: #1D2253;
+    font-size: 16px;
+    font-weight: 750;
+    line-height: 1.35;
+}
+
+.home-plan-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 10px;
+    margin: 7px 0;
+    border: 1px solid #E0DDF7;
+    border-radius: 13px;
+    background: rgba(255,255,255,.68);
+}
+
+.home-plan-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    border-radius: 11px;
+    background: #E8E5FF;
+    font-size: 19px;
+}
+
+.home-plan-text {
+    display: flex;
+    flex-direction: column;
+    color: #222653;
+    font-size: 13px;
+    line-height: 1.3;
+}
+
+.home-plan-text small {
+    margin-top: 3px;
+    color: #777BA0;
+    font-size: 11px;
+}
+
+.home-goal-title {
+    min-height: 55px;
+    margin: 12px 0;
+    color: #222653;
+    font-size: 17px;
+    font-weight: 750;
+    line-height: 1.35;
+}
+
+.home-category-icon {
+    width: 70px;
+    height: 70px;
+    margin: 4px auto 12px;
+    font-size: 37px;
+}
+
+.home-category-title {
+    min-height: 42px;
+    color: #202451;
+    font-size: 14px;
+    font-weight: 750;
+    text-align: center;
+}
+
+/* Карточки каталога получают свои цвета по типу материала. */
+.stApp [class*="st-key-catalog_grammar_"] > [data-testid="stVerticalBlockBorderWrapper"],
+.stApp [class*="st-key-catalog_grammar_"] [data-testid="stVerticalBlockBorderWrapper"] {
+    background: linear-gradient(135deg, #F4F1FF, #E8E4FF) !important;
+    border-left: 5px solid #8C7BE8 !important;
+}
+.stApp [class*="st-key-catalog_vocabulary_"] > [data-testid="stVerticalBlockBorderWrapper"],
+.stApp [class*="st-key-catalog_vocabulary_"] [data-testid="stVerticalBlockBorderWrapper"] {
+    background: linear-gradient(135deg, #FFF4FF, #F6E5FF) !important;
+    border-left: 5px solid #C27DDA !important;
+}
+.stApp [class*="st-key-catalog_speaking_"] > [data-testid="stVerticalBlockBorderWrapper"],
+.stApp [class*="st-key-catalog_speaking_"] [data-testid="stVerticalBlockBorderWrapper"] {
+    background: linear-gradient(135deg, #F0FFF6, #DFF6E9) !important;
+    border-left: 5px solid #5CB58A !important;
+}
+.stApp [class*="st-key-catalog_listening_"] > [data-testid="stVerticalBlockBorderWrapper"],
+.stApp [class*="st-key-catalog_listening_"] [data-testid="stVerticalBlockBorderWrapper"] {
+    background: linear-gradient(135deg, #FFF7F1, #FFE9DF) !important;
+    border-left: 5px solid #E49A70 !important;
+}
+
+/* =========================================================
+   АДАПТИВНОСТЬ: ПЛАНШЕТЫ И ТЕЛЕФОНЫ
+   ========================================================= */
+
+.st-key-mobile_nav {
+    display: none;
+}
+
+@media (max-width: 1050px) {
+    .block-container {
+        padding-left: 1.15rem !important;
+        padding-right: 1.15rem !important;
+    }
+
+    .stApp [data-testid="stHorizontalBlock"] {
+        flex-wrap: wrap !important;
+        gap: .8rem !important;
+    }
+
+    .stApp [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
+        flex: 1 1 245px !important;
+        min-width: 245px !important;
+        width: auto !important;
+    }
+
+    .lang-header {
+        gap: 14px;
+    }
+}
+
+@media (max-width: 760px) {
+    .block-container {
+        max-width: 100% !important;
+        padding: .75rem .8rem 2rem !important;
+    }
+
+    /* На узком экране используем верхний список разделов. */
+    [data-testid="stSidebar"] {
+        display: none !important;
+    }
+
+    .st-key-mobile_nav {
+        display: block !important;
+        margin: 0 0 .8rem 0;
+        padding: .65rem .75rem .25rem;
+        border: 1px solid #D7D4F7;
+        border-radius: 15px;
+        background: rgba(255,255,255,.86);
+        box-shadow: 0 3px 12px rgba(42,39,110,.05);
+    }
+
+    .stApp [data-testid="stHorizontalBlock"] {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        gap: .65rem !important;
+    }
+
+    .stApp [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
+        flex: 1 1 100% !important;
+        min-width: 100% !important;
+        width: 100% !important;
+    }
+
+    .lang-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        margin-bottom: 14px;
+        padding: 14px 16px;
+        border-radius: 17px;
+    }
+
+    .lang-brand {
+        font-size: 30px !important;
+    }
+
+    .lang-header-right {
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .lang-header-progress {
+        flex: 1 1 120px;
+        min-width: 0;
+    }
+
+    .lang-header-divider {
+        display: none;
+    }
+
+    .lang-avatar {
+        width: 36px;
+        height: 36px;
+    }
+
+    .home-hero {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        min-height: 0;
+        padding: 20px 17px;
+        border-radius: 18px;
+    }
+
+    .home-hero h2 {
+        font-size: 27px;
+    }
+
+    .home-hero p {
+        font-size: 14px;
+    }
+
+    .home-hero-art {
+        min-height: 112px;
+        min-width: 0;
+        flex-basis: auto;
+    }
+
+    .hero-laptop { font-size: 58px; }
+    .hero-plant { font-size: 40px; }
+    .hero-books { font-size: 42px; }
+    .hero-mug { font-size: 30px; }
+
+    .section-heading {
+        display: block;
+        margin-top: 18px;
+    }
+
+    .section-heading h3 {
+        font-size: 21px;
+    }
+
+    .section-heading span {
+        display: block;
+        margin-top: 4px;
+    }
+
+    .home-module-title {
+        min-height: 0;
+    }
+
+    .home-category-icon {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .stApp h1 {
+        font-size: 1.65rem !important;
+        line-height: 1.2 !important;
+    }
+
+    .stApp h2 {
+        font-size: 1.4rem !important;
+    }
+
+    .stApp h3 {
+        font-size: 1.15rem !important;
+    }
+
+    .stApp [data-testid="stButton"] button,
+    .stApp [data-testid="stFormSubmitButton"] button {
+        min-height: 46px !important;
+        white-space: normal !important;
+        line-height: 1.25 !important;
+        padding: .55rem .75rem !important;
+    }
+
+    /* Предотвращаем автоматическое увеличение масштаба в iOS. */
+    .stApp input,
+    .stApp textarea,
+    .stApp [data-baseweb="select"] {
+        font-size: 16px !important;
+    }
+
+    .stApp audio,
+    .stApp iframe {
+        max-width: 100% !important;
+    }
+
+    [data-testid="stDataFrame"] {
+        max-width: 100% !important;
+        overflow-x: auto !important;
+    }
+
+    [data-testid="stMetric"] {
+        padding: 13px !important;
+    }
+
+    [data-testid="stVerticalBlockBorderWrapper"] {
+        border-radius: 15px !important;
+    }
+}
+
+
+/* Авторизация LangAce. */
+.auth-brand {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 4px;
+    margin: 4px 0 0;
+    color: #25285F;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 48px;
+    font-style: italic;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+}
+
+.auth-brand i {
+    color: #8A79E8;
+    font-size: 22px;
+    font-style: normal;
+}
+
+.auth-brand-caption {
+    margin: -2px 0 22px;
+    color: #777BA0;
+    text-align: center;
+    font-size: 13px;
+}
+
+.st-key-auth_form_card {
+    background: rgba(255,255,255,.86) !important;
+    border: 1px solid #D8D5F7 !important;
+    border-radius: 22px !important;
+    padding: 22px !important;
+    box-shadow: 0 8px 25px rgba(57,50,130,.08);
+}
+
+.auth-art-card {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 560px;
+    overflow: hidden;
+    border: 1px solid #D8D5F7;
+    border-radius: 22px;
+    background:
+        radial-gradient(circle at 50% 40%, rgba(174,164,255,.45), transparent 42%),
+        linear-gradient(145deg, #F6F4FF, #E3E0FF);
+    box-shadow: 0 8px 25px rgba(57,50,130,.08);
+}
+
+.auth-art-orbit {
+    position: absolute;
+    width: 360px;
+    height: 360px;
+    border: 1px solid rgba(124,111,221,.23);
+    border-radius: 50%;
+}
+
+.auth-art-card > div:not(.auth-art-orbit) {
+    position: absolute;
+    filter: drop-shadow(0 8px 8px rgba(63,54,139,.13));
+}
+
+.auth-art-plant { top: 9%; left: 10%; font-size: 68px; }
+.auth-art-laptop { top: 25%; left: 34%; font-size: 108px; }
+.auth-art-books { top: 42%; right: 5%; font-size: 70px; }
+.auth-art-mug { bottom: 23%; right: 18%; font-size: 54px; }
+
+.auth-art-checklist {
+    left: 8%;
+    bottom: 17%;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 160px;
+    padding: 17px 19px;
+    border: 1px solid #D4D0F6;
+    border-radius: 15px;
+    background: rgba(255,255,255,.86);
+    color: #25285F;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.auth-art-checklist b {
+    margin-bottom: 2px;
+    font-size: 16px;
+}
+
+.auth-art-caption {
+    right: 8%;
+    bottom: 7%;
+    color: #696D9B;
+    font-size: 12px;
+    text-align: right;
+}
+
+@media (max-width: 760px) {
+    .auth-brand { font-size: 40px; }
+    .auth-brand-caption { margin-bottom: 12px; }
+    .st-key-auth_illustration { display: none !important; }
+    .st-key-auth_form_card { padding: 15px !important; }
+}
+
+
+/* =========================================================
+   LANGACE — КОМПОНОВКА И АДАПТИВНОСТЬ
+   ========================================================= */
+
+/* Убираем служебную панель Streamlit из пользовательского интерфейса.
+   Навигация и все действия приложения остаются внутри LangAce. */
+header[data-testid="stHeader"],
+[data-testid="stToolbar"],
+[data-testid="stDecoration"] {
+    display: none !important;
+    height: 0 !important;
+    min-height: 0 !important;
+}
+
+/* Верхний отступ основной области. */
+.stAppViewContainer > .main > .block-container {
+    padding-top: 1.15rem !important;
+    padding-bottom: 2.5rem !important;
+    max-width: 1600px !important;
+}
+
+/* Шапка: логотип по центру, прогресс и профиль справа. */
+.st-key-header_shell {
+    position: relative !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 0 18px 0 !important;
+}
+
+.st-key-header_shell .lang-header {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+    min-height: 86px;
+    margin: 0 !important;
+    padding: 13px 24px !important;
+    border-radius: 20px !important;
+    box-sizing: border-box;
+}
+
+.st-key-header_shell .lang-header-brand {
+    grid-column: 2;
+    justify-self: center;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.st-key-header_shell .lang-brand {
+    line-height: 1.05;
+    font-size: 36px !important;
+}
+
+.lang-brand-star {
+    display: inline-block;
+    margin-left: 4px;
+    color: #8B7CF0;
+    font-family: Arial, sans-serif;
+    font-size: .68em;
+    font-style: normal;
+    vertical-align: 10%;
+}
+
+.st-key-header_shell .lang-slogan {
+    margin-top: 5px;
+    font-size: 12px;
+}
+
+.st-key-header_shell .lang-header-right {
+    grid-column: 3;
+    justify-self: end;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-width: 0;
+}
+
+.st-key-header_shell .lang-header-progress {
+    min-width: 150px;
+    max-width: 210px;
+}
+
+.st-key-header_shell .lang-profile {
+    flex: 0 0 auto;
+    width: 190px;
+}
+
+.st-key-header_profile_hit {
+    position: absolute !important;
+    top: 50%;
+    right: 24px;
+    transform: translateY(-50%);
+    width: 190px !important;
+    z-index: 10;
+}
+
+.st-key-header_profile_hit button {
+    height: 58px !important;
+    background: transparent !important;
+    border: 1px solid transparent !important;
+    color: transparent !important;
+    box-shadow: none !important;
+}
+
+.st-key-header_profile_hit button * {
+    color: transparent !important;
+}
+
+/* Пользовательская карточка в боковом меню. */
+[data-testid="stSidebar"] {
+    min-width: 232px !important;
+    max-width: 232px !important;
+}
+
+[data-testid="stSidebar"] > div:first-child {
+    padding-top: 1.1rem;
+}
+
+.sidebar-profile-card {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 11px 10px;
+    margin: 0 0 22px;
+    border: 1px solid rgba(126, 119, 202, .18);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, .56);
+}
+
+.sidebar-profile-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    overflow: hidden;
+    border-radius: 50%;
+    background: #DCD8FF;
+}
+
+.sidebar-profile-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.sidebar-profile-copy {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 3px;
+}
+
+.sidebar-profile-copy strong {
+    overflow: hidden;
+    color: #25285E;
+    font-size: 14px;
+    font-weight: 750;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.sidebar-profile-copy span {
+    color: #777BA0;
+    font-size: 11px;
+}
+
+.sidebar-nav-title {
+    margin: 0 0 8px 3px;
+    color: #777BA0;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .2px;
+    text-transform: uppercase;
+}
+
+.sidebar-brand {
+    margin-top: 22px;
+    padding: 14px 4px 4px;
+    border-top: 1px solid rgba(126, 119, 202, .22);
+    color: #34336F;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 23px;
+    font-style: italic;
+    font-weight: 700;
+}
+
+/* Иллюстрация главной страницы. */
+.home-hero {
+    align-items: center;
+    min-height: 205px;
+    padding: 22px 28px;
+    gap: 22px;
+}
+
+.home-hero-copy {
+    flex: 1 1 48%;
+}
+
+.home-hero h2 {
+    max-width: 620px;
+    font-size: clamp(27px, 2.5vw, 38px);
+}
+
+.home-hero p {
+    max-width: 610px;
+    font-size: 15px;
+}
+
+.home-hero-art {
+    flex: 1 1 52%;
+    min-width: 280px;
+    min-height: 160px;
+    overflow: hidden;
+    background: transparent !important;
+    border-radius: 16px;
+}
+
+.home-hero-art img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 160px;
+    max-height: 205px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 16px;
+}
+
+/* Три показателя главной страницы получают разные спокойные акценты. */
+.st-key-home_stat_modules [data-testid="stMetric"] {
+    background: linear-gradient(135deg, #F1EEFF, #E5E0FF) !important;
+    border-color: #CEC6F6 !important;
+}
+
+.st-key-home_stat_tests [data-testid="stMetric"] {
+    background: linear-gradient(135deg, #EAF8F0, #DDF3E7) !important;
+    border-color: #BFE4CE !important;
+}
+
+.st-key-home_stat_days [data-testid="stMetric"] {
+    background: linear-gradient(135deg, #FFF4EC, #FFE8DE) !important;
+    border-color: #F0D0BE !important;
+}
+
+/* Правый блок плана и цели визуально отделён от ленты уроков. */
+.st-key-home_today_plan [data-testid="stVerticalBlockBorderWrapper"],
+.st-key-home_next_goal [data-testid="stVerticalBlockBorderWrapper"] {
+    border-radius: 18px !important;
+    background: rgba(255, 255, 255, .62) !important;
+}
+
+.st-key-home_today_plan h3,
+.st-key-home_next_goal h3 {
+    font-size: 19px !important;
+}
+
+/* Карточки каталога: категории из JSON окрашиваются по общей карте. */
+.stApp [class*="st-key-catalog_"] {
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+.stApp [class*="st-key-catalog_"] [data-testid="stVerticalBlockBorderWrapper"] {
+    min-height: 300px;
+    overflow: hidden !important;
+    border-radius: 19px !important;
+}
+
+.stApp .catalog-category {
+    position: relative;
+    z-index: 1;
+    align-items: center;
+    min-height: 48px;
+    gap: 12px;
+    margin-bottom: 16px;
+    font-size: 13px;
+}
+
+.stApp .catalog-category-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    font-size: 25px;
+}
+
+.stApp .catalog-category-name {
+    max-width: calc(100% - 58px);
+    line-height: 1.25;
+}
+
+.stApp [class*="st-key-catalog_"] h3 {
+    position: relative;
+    z-index: 1;
+    min-height: 62px;
+    max-width: 88%;
+    margin-top: 8px;
+    font-size: 18px !important;
+    line-height: 1.35 !important;
+}
+
+.stApp .catalog-card-art {
+    position: absolute;
+    right: 18px;
+    bottom: 72px;
+    z-index: 0;
+    font-size: 76px;
+    line-height: 1;
+    opacity: .16;
+    pointer-events: none;
+    filter: drop-shadow(0 7px 9px rgba(60, 50, 130, .16));
+}
+
+.stApp .catalog-status {
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    width: fit-content;
+    min-width: 120px;
+    padding: 8px 12px;
+    margin: 10px 0 12px;
+    border-radius: 999px;
+    font-size: 12px;
+}
+
+.stApp [class*="st-key-catalog_"] [data-testid="stButton"] {
+    position: relative;
+    z-index: 1;
+}
+
+/* Пропорции для ноутбуков и небольших планшетов. */
+@media (max-width: 1050px) {
+    .st-key-header_shell .lang-header {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        grid-template-rows: auto auto;
+        gap: 10px 14px;
+        padding: 14px 18px !important;
+    }
+
+    .st-key-header_shell .lang-header-brand {
+        grid-column: 1;
+        grid-row: 1;
+        justify-self: start;
+        text-align: left;
+    }
+
+    .st-key-header_shell .lang-header-right {
+        grid-column: 2;
+        grid-row: 1;
+        justify-self: end;
+        gap: 12px;
+    }
+
+    .st-key-header_shell .lang-brand {
+        font-size: 30px !important;
+    }
+
+    .st-key-header_shell .lang-header-progress {
+        min-width: 110px;
+        max-width: 145px;
+    }
+
+    .st-key-header_shell .lang-profile {
+        width: auto;
+    }
+
+    .st-key-header_profile_hit {
+        right: 16px;
+        width: 150px !important;
+    }
+}
+
+/* Телефон: компактная шапка, одна колонка контента и верхняя навигация. */
+@media (max-width: 760px) {
+    .stAppViewContainer > .main > .block-container {
+        padding: .7rem .8rem 1.7rem !important;
+    }
+
+    .st-key-header_shell {
+        margin-bottom: 12px !important;
+    }
+
+    .st-key-header_shell .lang-header {
+        display: flex !important;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        min-height: 0;
+        padding: 13px 15px !important;
+        border-radius: 16px !important;
+    }
+
+    .st-key-header_shell .lang-header-brand {
+        align-self: flex-start;
+        text-align: left;
+    }
+
+    .st-key-header_shell .lang-brand {
+        font-size: 29px !important;
+    }
+
+    .st-key-header_shell .lang-header-right {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .st-key-header_shell .lang-header-progress {
+        flex: 1 1 110px;
+        min-width: 0;
+        font-size: 12px;
+    }
+
+    .st-key-header_shell .lang-profile {
+        width: auto;
+        gap: 7px;
+    }
+
+    .st-key-header_shell .lang-profile-name {
+        font-size: 13px;
+    }
+
+    .st-key-header_shell .lang-profile-role {
+        font-size: 10px;
+    }
+
+    .st-key-header_profile_hit {
+        display: none !important;
+    }
+
+    .sidebar-profile-card {
+        margin-bottom: 14px;
+    }
+
+    .home-hero {
+        flex-direction: column;
+        align-items: stretch;
+        min-height: 0;
+        padding: 18px 16px;
+        gap: 10px;
+    }
+
+    .home-hero-art {
+        min-width: 0;
+        min-height: 120px;
+        width: 100%;
+    }
+
+    .home-hero-art img {
+        min-height: 120px;
+        max-height: 145px;
+    }
+
+    .stApp [class*="st-key-catalog_"] [data-testid="stVerticalBlockBorderWrapper"] {
+        min-height: 260px;
+    }
+
+    .stApp .catalog-card-art {
+        right: 14px;
+        bottom: 66px;
+        font-size: 66px;
+    }
+}
+
+
+/* Иллюстрация страницы авторизации. */
+.auth-art-image {
+    display: block !important;
+    min-height: 560px !important;
+    padding: 0 !important;
+    border-radius: 22px !important;
+    overflow: hidden !important;
+    background: #EAE7FF !important;
+}
+
+.auth-art-image img {
+    display: block;
+    width: 100%;
+    height: 560px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 22px;
+}
+
+@media (max-width: 1050px) {
+    .auth-art-image,
+    .auth-art-image img {
+        min-height: 460px !important;
+        height: 460px;
+    }
+}
+
+@media (max-width: 760px) {
+    .auth-art-image,
+    .auth-art-image img {
+        min-height: 0 !important;
+        height: auto;
+    }
+}
+
+.sidebar-profile-avatar svg {
+    width: 62%;
+    height: 62%;
+    stroke: #25285E !important;
+}
+
+.st-key-header_shell .lang-profile-name {
+    max-width: 125px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* =========================================================
+   LANGACE — ШАПКА И БОКОВАЯ НАВИГАЦИЯ
+   ========================================================= */
+
+/* Верхняя панель с логотипом приложения.
+   Элементы профиля располагаются в боковой панели. */
+.st-key-header_shell {
+    position: relative !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 0 22px 0 !important;
+    padding: 0 !important;
+}
+
+.st-key-header_shell .lang-header {
+    position: relative !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    min-height: 104px !important;
+    margin: 0 !important;
+    padding: 16px 24px !important;
+    overflow: hidden !important;
+    border: 0 !important;
+    border-radius: 0 0 24px 24px !important;
+    box-sizing: border-box !important;
+    background:
+        radial-gradient(ellipse at 7% 0%, rgba(167, 157, 255, .34), transparent 42%),
+        radial-gradient(ellipse at 93% 4%, rgba(190, 180, 255, .30), transparent 43%),
+        linear-gradient(100deg, #E8E5FF 0%, #F8F7FF 24%, #F4F2FF 72%, #E7E3FF 100%) !important;
+    box-shadow: 0 8px 24px rgba(92, 82, 170, .08) !important;
+}
+
+.st-key-header_shell .lang-header::before {
+    content: "";
+    position: absolute;
+    inset: -28px -3%;
+    pointer-events: none;
+    background:
+        radial-gradient(ellipse at 14% 30%, transparent 0 28%, rgba(164, 153, 255, .16) 29% 31%, transparent 32%),
+        radial-gradient(ellipse at 84% 18%, transparent 0 30%, rgba(164, 153, 255, .13) 31% 33%, transparent 34%),
+        linear-gradient(90deg, transparent, rgba(255,255,255,.42) 18%, rgba(255,255,255,.18) 50%, rgba(255,255,255,.42) 82%, transparent);
+    opacity: .9;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
+}
+
+.st-key-header_shell .lang-header-brand {
+    position: relative !important;
+    z-index: 1 !important;
+    display: block !important;
+    grid-column: auto !important;
+    justify-self: auto !important;
+    text-align: center !important;
+    white-space: nowrap !important;
+}
+
+.st-key-header_shell .lang-brand {
+    color: #24245F !important;
+    font-family: Georgia, "Times New Roman", serif !important;
+    font-size: 43px !important;
+    font-style: italic !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+    letter-spacing: -1.4px !important;
+    text-shadow: 0 2px 0 rgba(255,255,255,.75);
+}
+
+.st-key-header_shell .lang-brand-star {
+    color: #8879F4 !important;
+    font-size: .62em !important;
+    margin-left: 5px !important;
+    vertical-align: 22% !important;
+}
+
+.st-key-header_shell .lang-slogan,
+.st-key-header_shell .lang-header-right,
+.st-key-header_profile_hit {
+    display: none !important;
+}
+
+/* Информация об аккаунте и прогрессе располагается в боковой панели. */
+[data-testid="stSidebar"] {
+    min-width: 258px !important;
+    max-width: 258px !important;
+    width: 258px !important;
+}
+
+[data-testid="stSidebar"] > div:first-child {
+    padding-top: 1.1rem !important;
+}
+
+.sidebar-profile-card {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 14px !important;
+    padding: 15px 14px 13px !important;
+    margin: 0 0 24px !important;
+    border: 1px solid rgba(126, 119, 202, .22) !important;
+    border-radius: 19px !important;
+    background: rgba(255, 255, 255, .64) !important;
+    box-shadow: 0 5px 16px rgba(75, 69, 145, .06) !important;
+}
+
+.sidebar-profile-top {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+}
+
+.sidebar-profile-avatar {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex: 0 0 62px !important;
+    width: 62px !important;
+    height: 62px !important;
+    overflow: hidden !important;
+    border-radius: 50% !important;
+    border: 2px solid rgba(255,255,255,.95) !important;
+    background: #DCD8FF !important;
+    box-shadow: 0 2px 9px rgba(52, 48, 115, .16) !important;
+}
+
+.sidebar-profile-avatar img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    border-radius: 50% !important;
+}
+
+.sidebar-profile-avatar svg {
+    width: 62% !important;
+    height: 62% !important;
+}
+
+.sidebar-profile-copy {
+    display: flex !important;
+    flex-direction: column !important;
+    min-width: 0 !important;
+    gap: 4px !important;
+}
+
+.sidebar-profile-copy strong {
+    color: #25285E !important;
+    font-size: 16px !important;
+    font-weight: 800 !important;
+    line-height: 1.25 !important;
+    overflow-wrap: anywhere;
+}
+
+.sidebar-profile-copy span {
+    color: #777BA0 !important;
+    font-size: 12px !important;
+}
+
+.sidebar-profile-progress {
+    width: 100%;
+}
+
+.sidebar-profile-progress-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 7px;
+    color: #53557F;
+    font-size: 13px;
+}
+
+.sidebar-profile-progress-label strong {
+    color: #25285E;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.sidebar-profile-progress-track,
+.mobile-profile-progress-track {
+    display: block;
+    width: 100%;
+    height: 8px;
+    overflow: hidden;
+    border-radius: 999px;
+    background: #DAD8EF;
+}
+
+.sidebar-profile-progress-track span,
+.mobile-profile-progress-track span {
+    display: block;
+    height: 100%;
+    min-width: 0;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #7465E8, #A99CFF);
+    transition: width .25s ease;
+}
+
+.sidebar-profile-progress small {
+    display: block;
+    margin-top: 6px;
+    color: #8586A8;
+    font-size: 11px;
+}
+
+.sidebar-nav-title {
+    margin: 0 0 10px 4px !important;
+    color: #777BA0 !important;
+    font-size: 12px !important;
+    font-weight: 800 !important;
+    letter-spacing: .8px !important;
+    text-transform: uppercase !important;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 7px !important;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    display: flex !important;
+    align-items: center !important;
+    min-height: 49px !important;
+    padding: 11px 13px !important;
+    margin: 0 0 5px !important;
+    border-radius: 13px !important;
+    transition: background .18s ease, transform .18s ease !important;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label p,
+[data-testid="stSidebar"] [role="radiogroup"] label span {
+    color: #24254F !important;
+    font-size: 16.5px !important;
+    font-weight: 600 !important;
+    line-height: 1.3 !important;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background: rgba(192, 187, 255, .38) !important;
+    transform: translateX(2px);
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {
+    background: linear-gradient(100deg, #D8D4FF, #C8C4FA) !important;
+    box-shadow: inset 0 0 0 1px rgba(123, 111, 225, .16) !important;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) p,
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) span {
+    color: #20215A !important;
+    font-weight: 800 !important;
+}
+
+.st-key-sidebar_logout {
+    margin-top: 28px !important;
+    padding-top: 16px !important;
+    border-top: 1px solid rgba(126, 119, 202, .22) !important;
+}
+
+.st-key-sidebar_logout button {
+    min-height: 46px !important;
+    border-radius: 13px !important;
+    border-color: rgba(126, 119, 202, .35) !important;
+    background: rgba(255,255,255,.55) !important;
+    color: #34336F !important;
+    font-size: 14px !important;
+    font-weight: 750 !important;
+}
+
+.sidebar-brand {
+    margin-top: 16px !important;
+    padding: 13px 4px 2px !important;
+    color: #34336F !important;
+    font-size: 25px !important;
+}
+
+/* Мобильные элементы не занимают место на компьютере. */
+.st-key-mobile_profile_summary,
+.st-key-mobile_nav {
+    display: none !important;
+}
+
+/* Мобильная версия: компактная карточка пользователя и крупная навигация. */
+@media (max-width: 760px) {
+    .stAppViewContainer > .main > .block-container {
+        max-width: 100% !important;
+        padding: .45rem .75rem 1.8rem !important;
+    }
+
+    [data-testid="stSidebar"] {
+        display: none !important;
+    }
+
+    .st-key-header_shell {
+        margin-bottom: 12px !important;
+    }
+
+    .st-key-header_shell .lang-header {
+        min-height: 78px !important;
+        padding: 12px 14px !important;
+        border-radius: 0 0 17px 17px !important;
+    }
+
+    .st-key-header_shell .lang-brand {
+        font-size: 34px !important;
+    }
+
+    .st-key-mobile_profile_summary {
+        display: block !important;
+        margin: 0 0 10px !important;
+    }
+
+    .mobile-profile-card {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 11px 13px;
+        border: 1px solid #D8D4F7;
+        border-radius: 15px;
+        background: rgba(255,255,255,.82);
+        box-shadow: 0 3px 12px rgba(42,39,110,.05);
+    }
+
+    .mobile-profile-avatar {
+        display: flex;
+        flex: 0 0 52px;
+        width: 52px;
+        height: 52px;
+        overflow: hidden;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        background: #DCD8FF;
+        border: 2px solid #FFFFFF;
+    }
+
+    .mobile-profile-avatar img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 50%;
+    }
+
+    .mobile-profile-copy {
+        flex: 1 1 auto;
+        min-width: 0;
+        color: #25285E;
+    }
+
+    .mobile-profile-copy strong {
+        display: block;
+        margin-bottom: 3px;
+        font-size: 15px;
+        font-weight: 800;
+    }
+
+    .mobile-profile-copy span {
+        display: block;
+        margin-bottom: 6px;
+        color: #777BA0;
+        font-size: 12px;
+    }
+
+    .mobile-profile-progress-track {
+        height: 6px;
+    }
+
+    .st-key-mobile_nav {
+        display: block !important;
+        margin: 0 0 14px !important;
+        padding: 10px 12px 3px !important;
+        border: 1px solid #D8D4F7 !important;
+        border-radius: 15px !important;
+        background: rgba(255,255,255,.88) !important;
+        box-shadow: 0 3px 12px rgba(42,39,110,.05) !important;
+    }
+
+    .st-key-mobile_nav label,
+    .st-key-mobile_nav [data-testid="stSelectbox"] {
+        font-size: 15px !important;
+    }
+
+    .st-key-mobile_nav [data-baseweb="select"] {
+        min-height: 44px !important;
+    }
+
+    .stApp [data-testid="stHorizontalBlock"] {
+        flex-wrap: wrap !important;
+        gap: .65rem !important;
+    }
+
+    .stApp [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
+        flex: 1 1 100% !important;
+        min-width: 100% !important;
+        width: 100% !important;
+    }
+
+    .home-hero {
+        padding: 17px 15px !important;
+    }
+
+    .home-hero h2 {
+        font-size: 25px !important;
+        line-height: 1.18 !important;
+    }
+
+    .stApp h1 {
+        font-size: 1.65rem !important;
+        line-height: 1.2 !important;
+    }
+
+    .stApp h2 {
+        font-size: 1.35rem !important;
+    }
+
+    .stApp h3 {
+        font-size: 1.12rem !important;
+    }
+}
+
+/* ==========================================
+   LANGACE — КАРТОЧКИ ТЕСТОВ С ИЛЛЮСТРАЦИЯМИ
+   СВЕТЛАЯ ТЕМА
+   ========================================== */
+
+.test-page-tip {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 12px 0 18px;
+    padding: 12px 16px;
+    border: 1px solid #E0DDFB;
+    border-radius: 14px;
+    background: linear-gradient(100deg, #F1EFFF 0%, #E8E6FF 100%);
+    color: #30366C;
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+.test-page-tip-icon {
+    display: inline-flex;
+    flex: 0 0 25px;
+    width: 25px;
+    height: 25px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #FFFFFF;
+    color: #5874C5;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.test-page-tip-spark {
+    margin-left: auto;
+    color: #8C70F4;
+    font-size: 23px;
+}
+
+/* Общая форма карточки. */
+.stApp [class*="st-key-test_card_"] > [data-testid="stVerticalBlockBorderWrapper"],
+.stApp [class*="st-key-test_card_"] [data-testid="stVerticalBlockBorderWrapper"] {
+    min-height: 332px;
+    padding: 13px 14px 12px !important;
+    border: 1px solid #D9D5F5 !important;
+    border-radius: 19px !important;
+    background: linear-gradient(140deg, #FFFFFF 0%, #F5F3FF 100%) !important;
+    box-shadow: 0 5px 14px rgba(49, 53, 112, .07);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.stApp [class*="st-key-test_card_"]:hover > [data-testid="stVerticalBlockBorderWrapper"] {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 23px rgba(49, 53, 112, .13);
+}
+
+/* Категорийные оттенки карточек. */
+.stApp [class*="st-key-test_card_grammar_"] > [data-testid="stVerticalBlockBorderWrapper"] {
+    background: linear-gradient(135deg, #F7F4FF 0%, #EAE4FF 100%) !important;
+    border-color: #D3C8FA !important;
+    border-left: 5px solid #8874D8 !important;
+}
+
+.stApp [class*="st-key-test_card_speaking_"] > [data-testid="stVerticalBlockBorderWrapper"] {
+    background: linear-gradient(135deg, #F1FFF8 0%, #DFF7EC 100%) !important;
+    border-color: #C3EAD5 !important;
+    border-left: 5px solid #58A982 !important;
+}
+
+.stApp [class*="st-key-test_card_listening_"] > [data-testid="stVerticalBlockBorderWrapper"] {
+    background: linear-gradient(135deg, #FFF8F1 0%, #FFEBDD 100%) !important;
+    border-color: #F2D5C1 !important;
+    border-left: 5px solid #D9905F !important;
+}
+
+.stApp [class*="st-key-test_card_reading_"] > [data-testid="stVerticalBlockBorderWrapper"] {
+    background: linear-gradient(135deg, #F2F7FF 0%, #E1ECFF 100%) !important;
+    border-color: #C9D9F5 !important;
+    border-left: 5px solid #6F91D0 !important;
+}
+
+.stApp [class*="st-key-test_card_vocabulary_"] > [data-testid="stVerticalBlockBorderWrapper"] {
+    background: linear-gradient(135deg, #FFF6FF 0%, #F2E7FF 100%) !important;
+    border-color: #E2CFF5 !important;
+    border-left: 5px solid #A47BD2 !important;
+}
+
+.stApp [class*="st-key-test_card_control_"] > [data-testid="stVerticalBlockBorderWrapper"] {
+    background: linear-gradient(135deg, #FFFCF0 0%, #FFF1C9 100%) !important;
+    border: 1px solid #F2D47D !important;
+    border-left: 5px solid #E7B32E !important;
+    box-shadow: 0 5px 18px rgba(210, 158, 43, .13);
+}
+
+/* Подпись категории и её маленький значок. */
+.test-card-category {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 36px;
+    margin: 2px 0 10px;
+    color: #202653;
+    font-size: 13px;
+    line-height: 1.25;
+}
+
+.test-card-category-icon {
+    display: inline-flex;
+    flex: 0 0 34px;
+    width: 34px;
+    height: 34px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 11px;
+    background: rgba(255,255,255,.78);
+    box-shadow: 0 2px 7px rgba(40, 40, 90, .08);
+    font-size: 19px;
+}
+
+.test-card-category.grammar .test-card-category-icon { background: #DED5FF; }
+.test-card-category.speaking .test-card-category-icon { background: #CFF4DC; }
+.test-card-category.listening .test-card-category-icon { background: #FFE0C8; }
+.test-card-category.reading .test-card-category-icon { background: #D8E6FF; }
+.test-card-category.vocabulary .test-card-category-icon { background: #EBD8FF; }
+.test-card-category.control .test-card-category-icon { background: #FFE29A; }
+
+.test-card-title {
+    display: -webkit-box;
+    min-height: 74px;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    color: #171E4D;
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+/* Иллюстрации PNG с прозрачным фоном. */
+.stApp [class*="st-key-test_card_"] [data-testid="stImage"] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 !important;
+}
+
+.stApp [class*="st-key-test_card_"] [data-testid="stImage"] img {
+    display: block;
+    width: 100% !important;
+    max-width: 145px !important;
+    max-height: 145px !important;
+    object-fit: contain !important;
+    filter: drop-shadow(0 5px 8px rgba(67, 57, 130, .12));
+}
+
+.test-card-fallback-art {
+    display: flex;
+    min-height: 125px;
+    align-items: center;
+    justify-content: center;
+    color: #7668C7;
+    font-size: 66px;
+}
+
+.test-card-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 8px 0 10px;
+    color: #41496E;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.test-card-status {
+    display: inline-flex;
+    width: fit-content;
+    align-items: center;
+    gap: 6px;
+    margin: 0 0 11px;
+    padding: 6px 11px;
+    border-radius: 999px;
+    background: #E9EAF1;
+    color: #596078;
+    font-size: 12px;
+    font-weight: 750;
+}
+
+.test-card-status.available,
+.test-card-status.passed {
+    background: #D9F5E2;
+    color: #18733C;
+}
+
+.test-card-status.active {
+    background: #FFE9C9;
+    color: #96510E;
+}
+
+.test-card-status.failed,
+.test-card-status.timeout {
+    background: #F0EAF8;
+    color: #67527E;
+}
+
+.test-card-status.audio_missing,
+.test-card-status.error {
+    background: #FCE3E3;
+    color: #9D3434;
+}
+
+.stApp [class*="st-key-test_card_"] [data-testid="stButton"] button {
+    min-height: 42px !important;
+    border-radius: 11px !important;
+    background: #263F6A !important;
+    border: 1px solid #263F6A !important;
+    color: #FFFFFF !important;
+    font-size: 14px !important;
+    font-weight: 750 !important;
+}
+
+.stApp [class*="st-key-test_card_"] [data-testid="stButton"] button:hover {
+    background: #365889 !important;
+    border-color: #365889 !important;
+    transform: translateY(-1px);
+}
+
+/* Планшеты: две карточки в строке. */
+@media (max-width: 1050px) and (min-width: 761px) {
+    .stApp [class*="st-key-test_grid"] [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
+        flex: 1 1 47% !important;
+        min-width: 47% !important;
+    }
+}
+
+/* Телефоны: одна карточка в строке, иллюстрация остаётся рядом с заголовком. */
+@media (max-width: 760px) {
+    .stApp [class*="st-key-test_card_"] > [data-testid="stVerticalBlockBorderWrapper"],
+    .stApp [class*="st-key-test_card_"] [data-testid="stVerticalBlockBorderWrapper"] {
+        min-height: 0 !important;
+        padding: 12px 12px 11px !important;
+    }
+
+    .stApp [class*="st-key-test_card_"] [data-testid="stHorizontalBlock"] {
+        flex-wrap: nowrap !important;
+        gap: 8px !important;
+    }
+
+    .stApp [class*="st-key-test_card_"] [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:first-child {
+        flex: 1 1 66% !important;
+        width: 66% !important;
+        min-width: 0 !important;
+    }
+
+    .stApp [class*="st-key-test_card_"] [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:last-child {
+        flex: 0 0 31% !important;
+        width: 31% !important;
+        min-width: 0 !important;
+    }
+
+    .stApp [class*="st-key-test_card_"] [data-testid="stImage"] img {
+        max-width: 112px !important;
+        max-height: 112px !important;
+    }
+
+    .test-card-title {
+        min-height: 0;
+        font-size: 15px;
+        line-height: 1.3;
+    }
+
+    .test-card-meta {
+        gap: 12px;
+        font-size: 12px;
+    }
+
+    .test-page-tip {
+        align-items: flex-start;
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+}
+
+/* ==========================================
+   LANGACE — ИЛЛЮСТРАЦИИ КАРТОЧЕК УРОКОВ
+   СВЕТЛАЯ ТЕМА
+   ========================================== */
+
+/* Изображение категории располагается справа от названия урока. */
+.stApp [class*="st-key-catalog_"] [data-testid="stImage"] {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 0 !important;
+}
+
+.stApp [class*="st-key-catalog_"] [data-testid="stImage"] img {
+    display: block !important;
+    width: 100% !important;
+    max-width: 136px !important;
+    max-height: 136px !important;
+    object-fit: contain !important;
+    filter: drop-shadow(0 5px 8px rgba(67, 57, 130, .13));
+}
+
+.stApp [class*="st-key-catalog_"] .catalog-card-fallback {
+    display: flex;
+    min-height: 125px;
+    align-items: center;
+    justify-content: center;
+    font-size: 64px;
+    opacity: .78;
+}
+
+/* Две внутренние колонки карточки сохраняют пропорции. */
+.stApp [class*="st-key-catalog_"] [data-testid="stHorizontalBlock"] {
+    align-items: center !important;
+    gap: 8px !important;
+}
+
+@media (max-width: 760px) {
+    .stApp [class*="st-key-catalog_"] [data-testid="stHorizontalBlock"] {
+        flex-wrap: nowrap !important;
+        gap: 7px !important;
+    }
+
+    .stApp [class*="st-key-catalog_"] [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:first-child {
+        flex: 1 1 66% !important;
+        width: 66% !important;
+        min-width: 0 !important;
+    }
+
+    .stApp [class*="st-key-catalog_"] [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:last-child {
+        flex: 0 0 31% !important;
+        width: 31% !important;
+        min-width: 0 !important;
+    }
+
+    .stApp [class*="st-key-catalog_"] [data-testid="stImage"] img {
+        max-width: 108px !important;
+        max-height: 108px !important;
+    }
+
+    .stApp [class*="st-key-catalog_"] h3 {
+        max-width: 100% !important;
+        min-height: 0 !important;
+        font-size: 16px !important;
+    }
+}

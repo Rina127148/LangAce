@@ -1,0 +1,13 @@
+streamlit==1.65.0
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.15.3
+plotly==7.1.0
+Cython>=3.0,<4
+scikit-surprise==1.1.5
+argon2-cffi==25.1.0
+email-validator==2.4.0
+python-dotenv==1.2.4
+pillow==12.3.0
+psycopg[binary]>=3.2,<4
+psycopg-pool>=3.2,<4
